@@ -1,0 +1,301 @@
+iso,shutter_speed,aperture,brightness,contrast,waktu_pengambilan,lokasi,kualitas
+100,1/500,2.8,85,70,Siang,Outdoor,Bagus
+3200,1/50,1.8,30,40,Malam,Indoor,Jelek
+400,1/125,4,60,55,Sore,Outdoor,Bagus
+100,1/1000,8,90,80,Siang,Beach,Bagus
+800,1/30,5.6,45,35,Malam,Street,Jelek
+200,1/250,1.4,75,65,Pagi,Garden,Bagus
+1600,1/60,2,40,45,Malam,Indoor,Buram
+100,1/2000,2.8,95,85,Siang,Mountain,Bagus
+6400,1/100,4,20,30,Malam,Forest,Jelek
+100,1/10,11,50,60,Sore,City,Overexposed
+400,1/200,5.6,65,50,Siang,Indoor,Bagus
+200,1/400,2.8,80,70,Pagi,Outdoor,Bagus
+100,1/800,4,85,75,Siang,Beach,Bagus
+3200,1/15,1.8,35,25,Malam,Indoor,Buram
+800,1/125,2.8,55,60,Sore,Street,Bagus
+100,1/4000,1.4,98,90,Siang,Outdoor,Overexposed
+1600,1/50,2,42,40,Malam,Indoor,Jelek
+200,1/100,8,60,65,Pagi,Forest,Bagus
+400,1/500,4,70,60,Sore,Mountain,Bagus
+6400,1/200,1.4,25,35,Malam,Street,Jelek
+100,1/250,5.6,75,70,Siang,Garden,Bagus
+800,1/60,4,50,45,Malam,Indoor,Buram
+200,1/1000,2.8,85,80,Pagi,Beach,Bagus
+400,1/30,11,40,55,Sore,City,Jelek
+100,1/500,1.8,90,75,Siang,Outdoor,Bagus
+3200,1/100,2.8,35,40,Malam,Forest,Jelek
+1600,1/80,1.4,45,50,Malam,Street,Bagus
+200,1/200,5.6,65,60,Pagi,Mountain,Bagus
+100,1/125,8,70,75,Siang,Indoor,Bagus
+800,1/15,4,30,35,Malam,Indoor,Buram
+400,1/400,2.8,75,65,Sore,Garden,Bagus
+100,1/1000,1.4,95,85,Siang,Beach,Bagus
+6400,1/50,5.6,20,25,Malam,Street,Jelek
+200,1/60,11,50,55,Pagi,City,Bagus
+100,1/2000,2,90,80,Siang,Outdoor,Bagus
+3200,1/30,2.8,40,45,Malam,Forest,Jelek
+1600,1/125,1.8,55,50,Sore,Street,Bagus
+400,1/250,4,70,65,Pagi,Indoor,Bagus
+100,1/500,5.6,80,70,Siang,Mountain,Bagus
+800,1/10,8,45,40,Malam,Indoor,Buram
+200,1/800,1.4,85,75,Sore,Beach,Bagus
+100,1/4000,2.8,98,90,Siang,Outdoor,Overexposed
+3200,1/60,4,35,30,Malam,Forest,Jelek
+1600,1/200,2,50,45,Pagi,Street,Bagus
+400,1/100,5.6,65,60,Sore,Garden,Bagus
+100,1/1000,11,70,75,Siang,City,Bagus
+800,1/250,1.4,60,55,Malam,Indoor,Bagus
+200,1/500,2.8,80,70,Pagi,Outdoor,Bagus
+100,1/2000,4,90,80,Siang,Mountain,Bagus
+6400,1/15,5.6,25,20,Malam,Street,Jelek
+100,1/500,1.8,85,70,Siang,Outdoor,Bagus
+3200,1/50,1.4,35,30,Malam,Indoor,Jelek
+400,1/125,4,65,60,Sore,Outdoor,Bagus
+100,1/1000,8,90,85,Siang,Beach,Bagus
+800,1/30,5.6,40,45,Malam,Street,Buram
+200,1/250,2,75,70,Pagi,Garden,Bagus
+1600,1/60,2.8,45,40,Malam,Indoor,Jelek
+100,1/2000,1.4,95,90,Siang,Mountain,Overexposed
+6400,1/100,4,25,30,Malam,Forest,Jelek
+100,1/10,11,45,55,Sore,City,Buram
+400,1/200,5.6,60,50,Siang,Indoor,Bagus
+200,1/400,2.8,80,75,Pagi,Outdoor,Bagus
+100,1/800,4,85,80,Siang,Beach,Bagus
+3200,1/15,1.8,30,25,Malam,Indoor,Jelek
+800,1/125,2.8,55,65,Sore,Street,Bagus
+100,1/4000,1.4,99,95,Siang,Outdoor,Overexposed
+1600,1/50,2,40,45,Malam,Indoor,Jelek
+200,1/100,8,65,60,Pagi,Forest,Bagus
+400,1/500,4,75,70,Sore,Mountain,Bagus
+6400,1/200,1.4,30,35,Malam,Street,Jelek
+100,1/250,5.6,80,75,Siang,Garden,Bagus
+800,1/60,4,55,50,Malam,Indoor,Buram
+200,1/1000,2.8,85,85,Pagi,Beach,Bagus
+400,1/30,11,35,45,Sore,City,Jelek
+100,1/500,1.8,90,80,Siang,Outdoor,Bagus
+3200,1/100,2.8,40,40,Malam,Forest,Jelek
+1600,1/80,1.4,50,55,Malam,Street,Bagus
+200,1/200,5.6,65,65,Pagi,Mountain,Bagus
+100,1/125,8,70,80,Siang,Indoor,Bagus
+800,1/15,4,25,30,Malam,Indoor,Jelek
+400,1/400,2.8,80,75,Sore,Garden,Bagus
+100,1/1000,1.4,95,90,Siang,Beach,Bagus
+6400,1/50,5.6,20,20,Malam,Street,Jelek
+200,1/60,11,55,60,Pagi,City,Bagus
+100,1/2000,2,92,85,Siang,Outdoor,Bagus
+3200,1/30,2.8,45,40,Malam,Forest,Buram
+1600,1/125,1.8,60,55,Sore,Street,Bagus
+400,1/250,4,75,70,Pagi,Indoor,Bagus
+100,1/500,5.6,85,80,Siang,Mountain,Bagus
+800,1/10,8,40,35,Malam,Indoor,Jelek
+200,1/800,1.4,90,85,Sore,Beach,Bagus
+100,1/4000,2.8,97,92,Siang,Outdoor,Overexposed
+3200,1/60,4,30,25,Malam,Forest,Jelek
+1600,1/200,2,55,50,Pagi,Street,Bagus
+400,1/100,5.6,70,65,Sore,Garden,Bagus
+100,1/1000,11,75,80,Siang,City,Bagus
+800,1/250,1.4,65,60,Malam,Indoor,Bagus
+200,1/500,2.8,85,80,Pagi,Outdoor,Bagus
+100,1/2000,4,95,90,Siang,Mountain,Bagus
+6400,1/15,5.6,15,10,Malam,Street,Jelek
+100,1/1000,2.8,88,75,Siang,Stadion,Bagus
+1600,1/30,1.4,45,35,Malam,Kamar,Buram
+400,1/500,5.6,70,65,Pagi,Sawah,Bagus
+800,1/200,2.8,60,55,Sore,Kafe,Bagus
+100,1/15,11,40,60,Siang,Jalanan,Buram
+3200,1/100,1.8,35,30,Malam,Konser,Jelek
+200,1/800,4,82,70,Pagi,Pantai,Bagus
+100,1/4000,1.8,95,85,Siang,Lapangan,Overexposed
+1600,1/60,2,50,45,Malam,Restoran,Bagus
+400,1/125,8,65,70,Siang,Kantor,Bagus
+100,1/500,2.8,85,70,Siang,Outdoor,Bagus
+6400,1/50,4,25,20,Malam,Parkiran,Jelek
+800,1/250,2.8,58,60,Sore,Taman,Bagus
+200,1/1000,5.6,80,75,Pagi,Pegunungan,Bagus
+100,1/100,16,50,65,Siang,Arsitektur,Bagus
+1600,1/15,2.8,38,30,Malam,Lorong,Buram
+400,1/200,1.4,72,65,Sore,Ruang Tamu,Bagus
+3200,1/500,4,30,40,Malam,Jalan Raya,Jelek
+100,1/2000,2,90,80,Siang,Kolam Renang,Bagus
+800,1/80,1.8,55,50,Malam,Teras,Bagus
+100,1/500,4,85,75,Siang,Kebun,Bagus
+3200,1/25,1.4,40,35,Malam,Bioskop,Buram
+200,1/400,2.8,78,70,Pagi,Danau,Bagus
+400,1/1000,8,85,80,Siang,Perkotaan,Bagus
+100,1/50,11,55,60,Sore,Jembatan,Bagus
+1600,1/125,1.8,48,50,Malam,Pesta,Bagus
+6400,1/200,2.8,20,25,Malam,Basement,Jelek
+800,1/60,4,52,45,Sore,Pasar,Bagus
+200,1/250,5.6,70,65,Pagi,Halaman,Bagus
+100,1/800,1.4,92,80,Siang,Tepi Laut,Bagus
+3200,1/10,4,30,25,Malam,Museum,Jelek
+400,1/500,2.8,75,70,Pagi,Sekolah,Bagus
+100,1/1000,2,88,80,Siang,Lapangan Tenis,Bagus
+1600,1/30,5.6,40,40,Malam,Kamar Mandi,Buram
+800,1/200,1.8,65,60,Sore,Kedai Kopi,Bagus
+100,1/4000,2.8,98,90,Siang,Puncak Bukit,Overexposed
+3200,1/100,1.4,45,40,Malam,Galeri,Bagus
+400,1/250,8,60,65,Siang,Supermarket,Bagus
+200,1/500,4,80,75,Pagi,Pedesaan,Bagus
+6400,1/15,2.8,25,15,Malam,Gua,Jelek
+100,1/125,5.6,75,70,Siang,Kebun Binatang,Bagus
+800,1/60,2,50,55,Malam,Cafe Outdoor,Bagus
+400,1/1000,1.8,85,80,Sore,Rooftop,Bagus
+200,1/2000,2.8,90,85,Pagi,Bandara,Bagus
+100,1/10,16,45,50,Siang,Landmark,Buram
+3200,1/50,4,35,30,Malam,Stasiun,Jelek
+1600,1/250,1.4,55,50,Malam,Stadion Malam,Bagus
+800,1/125,8,50,55,Sore,Komplek,Bagus
+100,1/500,2.8,85,70,Siang,Dermaga,Bagus
+400,1/30,11,40,50,Pagi,Kabut,Jelek
+100,1/1000,4,88,75,Siang,Stadion,Bagus
+1600,1/20,1.4,48,38,Malam,Kamar,Buram
+400,1/400,5.6,72,68,Pagi,Sawah,Bagus
+800,1/250,2.8,62,58,Sore,Kafe,Bagus
+100,1/10,11,45,62,Siang,Jalanan,Buram
+3200,1/80,1.8,38,32,Malam,Konser,Jelek
+200,1/600,4,80,72,Pagi,Pantai,Bagus
+100,1/5000,1.8,98,88,Siang,Lapangan,Overexposed
+1600,1/80,2,52,48,Malam,Restoran,Bagus
+400,1/150,8,68,72,Siang,Kantor,Bagus
+100,1/600,2.8,82,72,Siang,Outdoor,Bagus
+6400,1/40,4,28,22,Malam,Parkiran,Jelek
+800,1/300,2.8,60,62,Sore,Taman,Bagus
+200,1/800,5.6,78,78,Pagi,Pegunungan,Bagus
+100,1/125,16,55,68,Siang,Arsitektur,Bagus
+1600,1/10,2.8,40,32,Malam,Lorong,Buram
+400,1/250,1.4,70,68,Sore,Ruang Tamu,Bagus
+3200,1/600,4,32,42,Malam,Jalan Raya,Jelek
+100,1/2500,2,88,82,Siang,Kolam Renang,Bagus
+800,1/100,1.8,58,52,Malam,Teras,Bagus
+100,1/400,4,82,78,Siang,Kebun,Bagus
+3200,1/20,1.4,42,38,Malam,Bioskop,Buram
+200,1/500,2.8,75,72,Pagi,Danau,Bagus
+400,1/800,8,82,82,Siang,Perkotaan,Bagus
+100,1/60,11,58,62,Sore,Jembatan,Bagus
+1600,1/150,1.8,50,52,Malam,Pesta,Bagus
+6400,1/250,2.8,22,28,Malam,Basement,Jelek
+800,1/80,4,55,48,Sore,Pasar,Bagus
+200,1/300,5.6,72,68,Pagi,Halaman,Bagus
+100,1/1000,1.4,90,82,Siang,Tepi Laut,Bagus
+3200,1/15,4,32,28,Malam,Museum,Jelek
+400,1/400,2.8,72,72,Pagi,Sekolah,Bagus
+100,1/1200,2,85,82,Siang,Lapangan Tenis,Bagus
+1600,1/25,5.6,42,42,Malam,Kamar Mandi,Buram
+800,1/250,1.8,68,62,Sore,Kedai Kopi,Bagus
+100,1/5000,2.8,99,92,Siang,Puncak Bukit,Overexposed
+3200,1/125,1.4,48,42,Malam,Galeri,Bagus
+400,1/300,8,62,68,Siang,Supermarket,Bagus
+200,1/600,4,78,78,Pagi,Pedesaan,Bagus
+6400,1/10,2.8,28,18,Malam,Gua,Jelek
+100,1/150,5.6,72,72,Siang,Kebun Binatang,Bagus
+800,1/80,2,52,58,Malam,Cafe Outdoor,Bagus
+400,1/1200,1.8,82,82,Sore,Rooftop,Bagus
+200,1/2500,2.8,88,88,Pagi,Bandara,Bagus
+100,1/5,16,48,52,Siang,Landmark,Buram
+3200,1/60,4,38,32,Malam,Stasiun,Jelek
+1600,1/300,1.4,58,52,Malam,Stadion Malam,Bagus
+800,1/150,8,52,58,Sore,Komplek,Bagus
+100,1/600,2.8,82,72,Siang,Dermaga,Bagus
+400,1/25,11,42,52,Pagi,Kabut,Jelek
+100,1/1000,1.8,85,80,Pagi,Taman Bunga,Bagus
+1600,1/40,2.8,45,40,Malam,Pasar Malam,Jelek
+400,1/200,5.6,65,60,Sore,Teras Rumah,Bagus
+100,1/250,11,75,85,Siang,Gunung,Bagus
+3200,1/10,4,30,25,Malam,Museum,Buram
+200,1/500,1.4,82,75,Pagi,Cafe,Bagus
+800,1/125,2,55,50,Sore,Pinggir Jalan,Bagus
+100,1/8000,1.8,90,95,Siang,Padang Pasir,Overexposed
+400,1/60,8,60,55,Pagi,Danau,Bagus
+1600,1/100,1.4,50,45,Malam,Konser Musik,Bagus
+100,1/400,2.8,80,70,Siang,Kebun Teh,Bagus
+6400,1/30,5.6,20,15,Malam,Hutan,Jelek
+200,1/1000,4,85,80,Pagi,Dermaga,Bagus
+800,1/15,2.8,40,30,Sore,Lorong Kota,Buram
+100,1/2000,2,95,90,Siang,Pantai,Overexposed
+400,1/125,5.6,70,65,Sore,Lapangan Bola,Bagus
+3200,1/80,1.8,42,35,Malam,Bar,Jelek
+100,1/500,8,78,75,Pagi,Bukit,Bagus
+1600,1/50,2,48,45,Malam,Restoran,Bagus
+200,1/250,1.4,75,70,Sore,Studio,Bagus
+100,1/1000,4,85,80,Siang,Perkotaan,Bagus
+6400,1/100,2.8,30,25,Malam,Basement,Jelek
+800,1/40,5.6,50,45,Sore,Taman Kota,Buram
+200,1/500,11,70,75,Pagi,Sawah,Bagus
+100,1/250,1.8,88,82,Siang,Gazebo,Bagus
+3200,1/15,4,35,30,Malam,Pameran,Jelek
+400,1/1000,2.8,80,75,Pagi,Kolam Ikan,Bagus
+1600,1/200,1.4,55,50,Malam,Jalan Tol,Bagus
+100,1/4000,5.6,98,90,Siang,Tepi Pantai,Overexposed
+800,1/125,8,55,60,Sore,Parkiran,Bagus
+100,1/1000,2.8,85,78,Siang,Sekolah,Bagus
+3200,1/30,1.8,40,38,Malam,Kafe Indoor,Buram
+400,1/250,4,72,68,Pagi,Kebun Binatang,Bagus
+800,1/500,1.4,65,60,Sore,Rooftop,Bagus
+100,1/15,16,42,55,Siang,Gedung Tua,Buram
+1600,1/60,2,48,42,Malam,Bioskop,Jelek
+200,1/800,2.8,82,75,Pagi,Bandara,Bagus
+100,1/5000,1.8,99,92,Siang,Lapangan Parkir,Overexposed
+400,1/125,8,62,65,Siang,Mall,Bagus
+6400,1/10,4,15,10,Malam,Gua,Jelek
+100,1/500,5.6,78,72,Siang,Candi,Bagus
+800,1/100,2.8,55,52,Malam,Jembatan,Bagus
+400,1/1000,1.8,85,80,Sore,Helipad,Bagus
+200,1/2000,2.8,90,85,Pagi,Mercusuar,Bagus
+100,1/10,22,40,45,Siang,Tugu,Buram
+3200,1/50,1.4,38,32,Malam,Lorong Gelap,Jelek
+1600,1/250,2.8,52,50,Malam,Stadion,Bagus
+800,1/125,5.6,50,58,Sore,Komplek,Bagus
+100,1/600,4,80,75,Siang,Pelabuhan,Bagus
+400,1/30,11,42,52,Pagi,Hutan Pinus,Jelek
+100,1/1200,2,86,78,Siang,Kebun Raya,Bagus
+1600,1/25,1.8,40,35,Malam,Pub,Buram
+400,1/800,5.6,75,68,Pagi,Sungai,Bagus
+800,1/200,2.8,62,55,Sore,Food Court,Bagus
+100,1/5,16,38,58,Siang,Monumen,Buram
+3200,1/100,2,42,35,Malam,Panggung Musik,Jelek
+200,1/1000,4,84,75,Pagi,Pantai Bali,Bagus
+100,1/6000,1.8,97,90,Siang,Lapangan Terbuka,Overexposed
+1600,1/80,2.8,55,50,Malam,Warung Makan,Bagus
+400,1/200,8,65,72,Siang,Lobby Kantor,Bagus
+100,1/500,2.8,80,70,Siang,Car Wash,Bagus
+6400,1/50,5.6,25,18,Malam,Underpass,Jelek
+800,1/300,1.8,62,65,Sore,Taman Bunga,Bagus
+200,1/1200,5.6,82,80,Pagi,Gunung Merapi,Bagus
+100,1/125,11,60,65,Siang,Museum Seni,Bagus
+1600,1/15,4,35,30,Malam,Labirin,Buram
+400,1/400,1.4,75,70,Sore,Teras Cafe,Bagus
+3200,1/800,2.8,35,45,Malam,Sirkuit,Jelek
+100,1/3200,2,90,85,Siang,Waterpark,Bagus
+800,1/100,1.8,60,55,Malam,Balkon Hotel,Bagus
+100,1/500,5.6,85,80,Siang,Kebun Jeruk,Bagus
+3200,1/20,2.8,40,35,Malam,Perpustakaan,Buram
+200,1/600,4,78,75,Pagi,Waduk Gajah Mungkur,Bagus
+400,1/1000,8,85,85,Siang,Bundaran HI,Bagus
+100,1/80,11,60,65,Sore,Flyover,Bagus
+1600,1/200,1.8,55,58,Malam,Kelab Malam,Bagus
+6400,1/400,2.8,25,30,Malam,Lapangan Basket,Jelek
+800,1/100,4,58,52,Sore,Pasar Ikan,Bagus
+200,1/400,5.6,75,70,Pagi,Halaman Sekolah,Bagus
+100,1/1200,1.4,92,85,Siang,Dermaga Ancol,Bagus
+3200,1/10,5.6,30,25,Malam,Galeri Lukis,Jelek
+400,1/500,2.8,75,75,Pagi,Taman Kanak-kanak,Bagus
+100,1/1600,2,88,85,Siang,Lapangan Golf,Bagus
+1600,1/30,8,40,45,Malam,Dapur,Buram
+800,1/300,1.8,70,65,Sore,Kedai Kopi,Bagus
+100,1/8000,4,98,95,Siang,Gurun Pasir,Overexposed
+3200,1/150,1.4,50,45,Malam,Teater,Bagus
+400,1/400,11,65,70,Siang,Minimarket,Bagus
+200,1/800,4,80,80,Pagi,Persawahan,Bagus
+6400,1/15,5.6,25,15,Malam,Ruang Bawah Tanah,Jelek
+100,1/200,8,75,75,Siang,Taman Safari,Bagus
+800,1/100,2,55,60,Malam,Pesta Ulang Tahun,Bagus
+400,1/1500,1.8,85,85,Sore,Rooftop Bar,Bagus
+200,1/3200,2.8,90,90,Pagi,Hanggar Pesawat,Bagus
+100,1/8,22,45,55,Siang,Patung Besar,Buram
+3200,1/80,4,40,35,Malam,Stasiun Kereta,Jelek
+1600,1/400,1.4,60,55,Malam,Stadion Gelora,Bagus
+800,1/200,8,55,62,Sore,Perumahan,Bagus
+100,1/800,4,85,75,Siang,Pantai Pandawa,Bagus
+400,1/30,16,45,55,Pagi,Kabut Pagi,Jelek
